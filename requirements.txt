@@ -1,0 +1,15 @@
+crewai==0.41.1
+crewai-tools==0.21.0
+
+langchain-google-genai==1.0.5
+load-dotenv==0.1.0
+python-dotenv==1.0.1
+
+litellm==1.40.3
+
+# Sometimes needed for CrewAI tools
+pydantic==1.10.14
+pydantic-core==2.14.6
+
+# Avoids native provider errors
+chromadb==0.4.24

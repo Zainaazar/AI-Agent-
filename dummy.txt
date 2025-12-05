@@ -1,0 +1,12 @@
+conda create -p AI_Agent_Env python==3.10 -y
+# To activate this environment, use
+ $ conda activate "C:\Users\ABC\Desktop\AI AGENT\AI_Agent_Env"
+#
+# To deactivate an active environment, use
+$ conda deactivate
+
+install libraries
+pip install --force-reinstall -r requirements.txt
+
+serper.dev/dashboard
+cd crewgooglegemini
